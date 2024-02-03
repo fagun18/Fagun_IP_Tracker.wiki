@@ -1,0 +1,2 @@
+## Customization
+Users can customize the script by modifying the code to suit their specific needs, such as changing the API key, adding more information display options, or enhancing the user interface.
