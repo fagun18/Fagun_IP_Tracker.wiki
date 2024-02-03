@@ -9,7 +9,7 @@ The IP Information Tracker is a Python script designed to provide detailed infor
 - [Installation](Installation.md)
 - [Usage](Usage.md)
 - [Video Tutorial](https://youtu.be/lH_hZS6zDjM)
-- [Documentation](Documentation.md)
+- [Documentation](https://www.linkedin.com/pulse/fagun-ip-information-tracker-documentation-mejbaur-bahar-fagun-vsugc/)
 - [Script Structure](Script-Structure.md)
 - [Customization](Customization.md)
 
