@@ -8,7 +8,7 @@ The IP Information Tracker is a Python script designed to provide detailed infor
 - [Prerequisites](Prerequisites.md)
 - [Installation](Installation.md)
 - [Usage](Usage.md)
-- [Video Tutorial](Video-Tutorial.md)
+- [Video Tutorial](https://youtu.be/lH_hZS6zDjM)
 - [Documentation](Documentation.md)
 - [Script Structure](Script-Structure.md)
 - [Customization](Customization.md)
