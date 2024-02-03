@@ -41,7 +41,6 @@ To use the IP Information Tracker, you need:
 5. **Usage Page (Usage.md):**
    Expand on how users can use your script.
 
-```markdown
 # Usage
 
 - Run the script in a Python environment:
