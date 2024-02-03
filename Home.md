@@ -3,7 +3,7 @@
 ## Overview
 The IP Information Tracker is a Python script designed to provide detailed information about a specified IP address. It utilizes two different APIs, IP Stack and IP API, to gather geographical and network-related data. This wiki provides in-depth documentation, features, prerequisites, installation steps, usage guidelines, and more.
 
-- [Home](Home.md)
+- [Home](https://github.com/fagun18/Fagun_IP_Tracker)
 - [Features](Features.md)
 - [Prerequisites](Prerequisites.md)
 - [Installation](Installation.md)
